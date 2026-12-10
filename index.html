@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="J.A.R.V.I.S. is a lightweight Windows desktop HUD built with PyQt5."
+    />
+    <meta name="theme-color" content="#07111d" />
+    <title>J.A.R.V.I.S. Desktop HUD</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background: #07111d;
+        color: #e7f5ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        padding: 2rem;
+        place-items: center;
+        background:
+          radial-gradient(ellipse at 50% 35%, #123149 0, transparent 55%),
+          #07111d;
+      }
+
+      main {
+        width: min(100%, 38rem);
+        padding: clamp(2rem, 7vw, 4rem);
+        border: 1px solid #24445b;
+        border-radius: 1.5rem;
+        background: rgb(7 17 29 / 88%);
+        box-shadow: 0 1.5rem 5rem rgb(0 0 0 / 35%);
+      }
+
+      .eyebrow {
+        color: #58d9ff;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 1rem 0;
+        font-size: clamp(2.5rem, 9vw, 4rem);
+        letter-spacing: -0.06em;
+      }
+
+      p {
+        color: #b6cbd9;
+        line-height: 1.7;
+      }
+
+      .notice {
+        margin: 2rem 0;
+        padding: 1rem 1.2rem;
+        border-left: 3px solid #58d9ff;
+        border-radius: 0.25rem;
+        background: #102333;
+      }
+
+      .notice p {
+        margin: 0;
+      }
+
+      a {
+        display: inline-block;
+        padding: 0.8rem 1.1rem;
+        border-radius: 0.65rem;
+        background: #58d9ff;
+        color: #06121c;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      a:hover,
+      a:focus-visible {
+        background: #9aeaff;
+      }
+
+      a:focus-visible {
+        outline: 3px solid #e7f5ff;
+        outline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">J.A.R.V.I.S. / Desktop Assistant</p>
+      <h1>System online.</h1>
+      <p>
+        This project contains a lightweight PyQt5 HUD for the Windows desktop.
+        The HUD runs on your computer alongside the assistant; it is not a
+        browser app.
+      </p>
+      <div class="notice">
+        <p>
+          This page is hosted on Vercel. Vercel serves websites and server
+          functions, but cannot display a native Windows desktop window.
+        </p>
+      </div>
+      <a href="https://github.com/ramcharanreddy1885-ship-it/charan">
+        View project on GitHub
+      </a>
+    </main>
+  </body>
+</html>
